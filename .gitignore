@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Streamlit / temp files
+*.streamlit/
+
+# FAISS index (vector store)
+faiss_index/
+
+# Environment files
+.env
+.env.* 
+
+# Logs
+*.log
+
+# Documentation
+docs/
